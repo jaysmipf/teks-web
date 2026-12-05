@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://teks.page/sitemap.xml
